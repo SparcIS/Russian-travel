@@ -17,4 +17,4 @@
 
 * Media Queries
 
-[Перейти к проекту ](https://sparcis.github.io/russian-travel/)
+[Перейти к проекту ](https://sparcis.github.io/Russian-travel/)
