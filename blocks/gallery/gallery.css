@@ -1,0 +1,32 @@
+.gallery {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, 284px);
+  grid-gap: 16px;
+  width: 100%;
+  padding: 92px 0 0 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(auto-fit, 300px);
+    grid-gap: 14px;
+  }
+} 
+
+@media screen and (max-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(auto-fit, 352px);
+    grid-gap: 16px;
+    padding: 88px 0 0 0;
+  }
+} 
+
+@media screen and (max-width: 352px) {
+  .gallery {
+    padding: 64px 0 0 0;
+    grid-gap: 12px;
+    grid-template-columns: minmax(min-content, max-content);
+  }
+} 
+

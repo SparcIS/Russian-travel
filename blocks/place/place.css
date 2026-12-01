@@ -1,0 +1,29 @@
+.place {
+  display: grid;
+  grid-template-columns: minmax(min-content, 460px) minmax(min-content, 484px);
+  grid-gap: 0 40px;
+}
+
+@media screen and (max-width: 1024px) {
+  .place {
+    grid-template-columns: minmax(min-content, 440px) minmax(min-content, 484px);
+    grid-gap: 0 32px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .place {
+    grid-template-columns: minmax(min-content, 340px) minmax(min-content, 352px);
+    grid-gap: 0 28px;
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .place {
+    grid-template-columns: 1fr;
+    grid-gap: 0;
+  }
+}
+
+
+
